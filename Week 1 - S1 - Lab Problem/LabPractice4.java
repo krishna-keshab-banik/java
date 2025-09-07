@@ -35,3 +35,4 @@ public class LabPractice4 {
         sc.close();
     }
 }
+
